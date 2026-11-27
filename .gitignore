@@ -1,0 +1,18 @@
+# Environment variables & secrets (never commit real API keys)
+.env
+.env.local
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local SQLite database & logs
+smartpatient.db
+*.db
+*.log
+
+# Colab helper binaries & archives
+cloudflared
+*.zip
